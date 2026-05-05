@@ -1,0 +1,47 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "user1",
+      "password": "password1",
+      "email": "user1@example.com"
+    },
+    {
+      "id": "2",
+      "username": "user2",
+      "password": "password2",
+      "email": "user2@example.com"
+    }
+  ],
+  "blogPosts": [
+    {
+      "id": "1",
+      "userId": 1,
+      "title": "Second Blog Post",
+      "content": "This is  Pavan the content of the second blog post. Ut enim ad minim veniam...",
+      "summary": "Summary of the second blog post.",
+      "comments": [
+        {
+          "id": 3,
+          "userId": 1,
+          "comment": "Interesting read."
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "userId": 2,
+      "title": "Second Blog Post",
+      "content": "This is the content of the second blog post. Ut enim ad minim veniam...",
+      "summary": "Summary of the second blog post.",
+      "comments": [
+        {
+          "id": 3,
+          "userId": 1,
+          "comment": "Interesting read."
+        }
+      ]
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
